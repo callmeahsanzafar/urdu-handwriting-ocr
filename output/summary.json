@@ -1,0 +1,229 @@
+{
+  "image": "output/sample_page.png",
+  "sample": {
+    "path": "output/sample_page.png",
+    "kind": "printed-style sample rendered with NotoNastaliqUrdu-Regular.ttf (raqm shaping=on); NOT handwriting",
+    "lines": [
+      "اردو زبان پاکستان کی قومی زبان ہے",
+      "علم حاصل کرنا ہر انسان کا حق ہے",
+      "محنت کامیابی کی کنجی ہے"
+    ],
+    "width": 1000,
+    "height": 460
+  },
+  "otsu_threshold": 140,
+  "ink_ratio": 0.0257,
+  "lines": [
+    {
+      "box": {
+        "x0": 400,
+        "y0": 69,
+        "x1": 939,
+        "y1": 170,
+        "width": 539,
+        "height": 101
+      },
+      "words_right_to_left": [
+        {
+          "x0": 876,
+          "y0": 121,
+          "x1": 926,
+          "y1": 150,
+          "width": 50,
+          "height": 29
+        },
+        {
+          "x0": 831,
+          "y0": 107,
+          "x1": 873,
+          "y1": 162,
+          "width": 42,
+          "height": 55
+        },
+        {
+          "x0": 789,
+          "y0": 119,
+          "x1": 827,
+          "y1": 162,
+          "width": 38,
+          "height": 43
+        },
+        {
+          "x0": 704,
+          "y0": 70,
+          "x1": 788,
+          "y1": 169,
+          "width": 84,
+          "height": 99
+        },
+        {
+          "x0": 625,
+          "y0": 76,
+          "x1": 700,
+          "y1": 162,
+          "width": 75,
+          "height": 86
+        },
+        {
+          "x0": 551,
+          "y0": 92,
+          "x1": 624,
+          "y1": 162,
+          "width": 73,
+          "height": 70
+        },
+        {
+          "x0": 508,
+          "y0": 107,
+          "x1": 550,
+          "y1": 162,
+          "width": 42,
+          "height": 55
+        },
+        {
+          "x0": 466,
+          "y0": 119,
+          "x1": 504,
+          "y1": 162,
+          "width": 38,
+          "height": 43
+        },
+        {
+          "x0": 401,
+          "y0": 117,
+          "x1": 462,
+          "y1": 166,
+          "width": 61,
+          "height": 49
+        }
+      ],
+      "crnn_input_shape": [
+        64,
+        342
+      ],
+      "recognised_text": null
+    },
+    {
+      "box": {
+        "x0": 425,
+        "y0": 205,
+        "x1": 941,
+        "y1": 303,
+        "width": 516,
+        "height": 98
+      },
+      "words_right_to_left": [
+        {
+          "x0": 882,
+          "y0": 215,
+          "x1": 940,
+          "y1": 302,
+          "width": 58,
+          "height": 87
+        },
+        {
+          "x0": 847,
+          "y0": 237,
+          "x1": 879,
+          "y1": 277,
+          "width": 32,
+          "height": 40
+        },
+        {
+          "x0": 719,
+          "y0": 206,
+          "x1": 846,
+          "y1": 292,
+          "width": 127,
+          "height": 86
+        },
+        {
+          "x0": 667,
+          "y0": 235,
+          "x1": 713,
+          "y1": 296,
+          "width": 46,
+          "height": 61
+        },
+        {
+          "x0": 620,
+          "y0": 230,
+          "x1": 667,
+          "y1": 277,
+          "width": 47,
+          "height": 47
+        },
+        {
+          "x0": 553,
+          "y0": 228,
+          "x1": 617,
+          "y1": 292,
+          "width": 64,
+          "height": 64
+        },
+        {
+          "x0": 491,
+          "y0": 236,
+          "x1": 544,
+          "y1": 292,
+          "width": 53,
+          "height": 56
+        },
+        {
+          "x0": 426,
+          "y0": 247,
+          "x1": 487,
+          "y1": 296,
+          "width": 61,
+          "height": 49
+        }
+      ],
+      "crnn_input_shape": [
+        64,
+        337
+      ],
+      "recognised_text": null
+    },
+    {
+      "box": {
+        "x0": 566,
+        "y0": 310,
+        "x1": 942,
+        "y1": 427,
+        "width": 376,
+        "height": 117
+      },
+      "words_right_to_left": [
+        {
+          "x0": 821,
+          "y0": 349,
+          "x1": 941,
+          "y1": 408,
+          "width": 120,
+          "height": 59
+        },
+        {
+          "x0": 632,
+          "y0": 311,
+          "x1": 819,
+          "y1": 424,
+          "width": 187,
+          "height": 113
+        },
+        {
+          "x0": 567,
+          "y0": 377,
+          "x1": 628,
+          "y1": 426,
+          "width": 61,
+          "height": 49
+        }
+      ],
+      "crnn_input_shape": [
+        64,
+        206
+      ],
+      "recognised_text": null
+    }
+  ]
+}
